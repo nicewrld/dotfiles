@@ -1,0 +1,57 @@
+{
+  "awsAuthRefresh": "aws sso login",
+  "env": {
+    "CLAUDE_CODE_USE_BEDROCK": "1",
+    "AWS_REGION": "us-east-1",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "us.anthropic.claude-sonnet-4-6",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "arn:aws:bedrock:us-east-1:464413203358:application-inference-profile/g5l330agskd4"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(bun init:*)",
+      "Bash(bun:*)",
+      "Bash(npx tsx:*)",
+      "Bash(python3:*)",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_snapshot",
+      "mcp__plugin_playwright_playwright__browser_take_screenshot",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_wait_for",
+      "mcp__plugin_playwright_playwright__browser_press_key",
+      "Bash(git submodule:*)",
+      "mcp__chrome-devtools__take_snapshot",
+      "mcp__chrome-devtools__list_network_requests",
+      "mcp__chrome-devtools__list_pages",
+      "mcp__chrome-devtools__get_network_request",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__click",
+      "mcp__chrome-devtools__take_screenshot",
+      "Bash(cat:*)",
+      "mcp__plugin_playwright_playwright__browser_close",
+      "WebFetch(domain:repoe-fork.github.io)",
+      "mcp__plugin_playwright_playwright__browser_network_requests",
+      "Bash(npx tsc:*)",
+      "mcp__plugin_playwright_playwright__browser_hover",
+      "Bash(grep:*)"
+    ],
+    "defaultMode": "plan"
+  },
+  "model": "opus",
+  "enabledPlugins": {
+    "playwright@claude-plugins-official": false,
+    "security-guidance@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": false,
+    "pyright-lsp@claude-plugins-official": true,
+    "lapdog@lapdog": true
+  },
+  "extraKnownMarketplaces": {
+    "lapdog": {
+      "source": {
+        "source": "github",
+        "repo": "DataDog/dd-apm-test-agent"
+      }
+    }
+  },
+  "effortLevel": "xhigh"
+}
